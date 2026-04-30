@@ -1,0 +1,30 @@
+# UTS Deep Learning - Dependencies
+# Install dengan: pip install -r requirements.txt
+
+# Core Data Science
+numpy==1.24.3
+pandas==2.0.3
+matplotlib==3.7.2
+seaborn==0.12.2
+scikit-learn==1.3.0
+scipy==1.11.1
+
+# Image Processing (Kasus 2 - MNIST)
+scikit-image==0.21.0
+Pillow==10.0.0
+
+# NLP (Kasus 3 - Disaster Tweets)
+nltk==3.8.1
+wordcloud==1.9.2
+
+# Deep Learning (Optional - Kasus 3 BiLSTM)
+# torch==2.0.1
+# torchvision==0.15.2
+
+# Jupyter
+jupyter==1.0.0
+ipython==8.14.0
+
+# Utilities
+tqdm==4.65.0
+joblib==1.3.1

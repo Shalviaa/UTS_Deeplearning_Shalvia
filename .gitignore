@@ -1,0 +1,54 @@
+# Dataset files (uploading initial Kaggle datasets)
+# Uncomment if you want to exclude datasets from GitHub
+# **/dataset/*.csv
+# **/dataset/*.zip
+!**/dataset/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model outputs
+*.pkl
+*.h5
+*.pth
+*.pt
+
+# Submission files (generated)
+**/submission.csv
+
+# Logs
+*.log
